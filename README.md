@@ -185,7 +185,7 @@ The **preset bar** at the top of the window gives quick access to your presets.
 
 * **◀** and **▶** load the previous or next preset
 * Click the **preset name** to open or close the preset manager. An asterisk (**\***) means you changed the settings since loading it.
-* **SAVE** saves your changes into the current preset (the factory preset asks for a new name instead)
+* The **☰** button opens a small menu. **Overwrite** saves your changes into the current preset and names it, so you always know what you replace (it is greyed out for a factory preset). **Save As...** saves a new preset, and **Preset Manager** opens or closes the manager.
 * **A** and **B** hold two sets of settings to compare two ideas, and **A>B** (or **B>A**) copies the current settings to the other side
 
 The **preset manager** opens over the panel.
@@ -256,9 +256,9 @@ It can also be used creatively on individual tracks, and with **CLIP** switched 
 ## Installation
 
 1. Download the archive for your system.
-   * **macOS**: `SK Krowka-2.0.0-macOS.zip` (`SK Krowka.vst3`, and `SK Krowka.component` for AU)
-   * **Windows**: `SK Krowka-2.0.0-Windows.zip` (`SK Krowka.vst3`)
-   * **Linux**: `SK Krowka-2.0.0-Linux.zip` (`SK Krowka.vst3` and `SK Krowka.lv2`)
+   * **macOS**: `SK Krowka-2.1.0-macOS.zip` (`SK Krowka.vst3`, and `SK Krowka.component` for AU)
+   * **Windows**: `SK Krowka-2.1.0-Windows.zip` (`SK Krowka.vst3`)
+   * **Linux**: `SK Krowka-2.1.0-Linux.zip` (`SK Krowka.vst3` and `SK Krowka.lv2`)
 2. Unzip the downloaded archive.
 3. Copy the files into your system's plugin folder.
 
@@ -272,7 +272,7 @@ It can also be used creatively on individual tracks, and with **CLIP** switched 
 
 4. Restart your DAW and rescan plugins if needed.
 
-If you are updating from version 1.0, replace the old files with the new ones in the same folder, so that your DAW does not find two copies.
+If you are updating from an earlier version, replace the old files with the new ones in the same folder, so that your DAW does not find two copies.
 
 ---
 
