@@ -26,6 +26,13 @@ SK Krowka is available in VST3 format (Windows, macOS and Linux), Audio Unit (AU
 
 ---
 
+## What's new in version 2.1
+
+* The **SAVE** button is replaced by a **☰** menu with **Overwrite**, **Save As...** and **Preset Manager**, so you can no longer overwrite a preset by accident
+* The tooltips are gone
+
+---
+
 ## What's new in version 2.0
 
 * **A brand-new interface**, styled like a 500-series hardware module, with a resizable window
